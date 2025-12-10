@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu_dashboard"
+        android:icon="@drawable/ic_dashboard"
+        android:title="Dashboard" />
+    <item
+        android:id="@+id/menu_journal"
+        android:icon="@drawable/ic_journal"
+        android:title="Journal" />
+    <item
+        android:id="@+id/menu_habits"
+        android:icon="@drawable/ic_habits"
+        android:title="Habits" />
+    <item
+        android:id="@+id/menu_reminders"
+        android:icon="@drawable/ic_reminders"
+        android:title="Reminders" />
+</menu>

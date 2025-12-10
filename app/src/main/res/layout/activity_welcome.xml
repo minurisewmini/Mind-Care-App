@@ -1,0 +1,72 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <!-- Top Image -->
+    <ImageView
+        android:layout_width="220dp"
+        android:layout_height="220dp"
+        android:src="@drawable/img_6"
+        android:contentDescription="Welcome"
+        android:layout_marginBottom="28dp"
+        android:scaleType="fitCenter" />
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome to MindCare"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:gravity="center"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Subtitle with rounded background -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Your personal guide to mental well-being and mindfulness 🌸"
+        android:textSize="16sp"
+        android:textColor="@color/dark_gray"
+        android:gravity="center"
+        android:background="@drawable/bg_subtitle"
+        android:padding="16dp"
+        android:lineSpacingExtra="4dp"
+        android:layout_marginBottom="40dp"/>
+
+    <!-- Main Continue Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnContinue"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Continue"
+        android:textSize="18sp"
+        android:textAllCaps="false"
+        android:backgroundTint="@color/green"
+        android:textColor="@color/white"
+        app:cornerRadius="30dp"
+        android:padding="14dp"
+        android:elevation="6dp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Secondary Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSkip"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Skip for now"
+        android:textSize="16sp"
+        android:textAllCaps="false"
+        android:backgroundTint="@color/white"
+        android:textColor="@color/green"
+        app:cornerRadius="30dp"
+        android:strokeColor="@color/green"
+        android:width="2dp"
+        android:padding="12dp"/>
+</LinearLayout>

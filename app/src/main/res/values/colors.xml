@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="green">#4CAF50</color> <!-- Material green -->
+    <color name="dark_gray">#555555</color> <!-- optional -->
+
+    <color name="reminder_enabled_bg">#E8F5E9</color> <!-- soft mint green -->
+    <color name="reminder_disabled_bg">#FFFFFF</color>
+    <color name="reminder_enabled_icon">#4CAF50</color> <!-- primary green -->
+    <color name="reminder_disabled_icon">#9E9E9E</color>
+    <color name="reminder_title">#212121</color>
+    <color name="reminder_time">#616161</color>
+
+
+        <!-- Existing colors -->
+
+        <color name="red">#F44336</color>
+        <color name="gray">#9E9E9E</color>
+    <color name="light_green_bg">#E8F5E9</color>
+
+
+
+</resources>

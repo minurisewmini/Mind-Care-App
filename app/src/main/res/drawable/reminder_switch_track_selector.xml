@@ -1,0 +1,7 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- ON (Bright Green) -->
+    <item android:color="#4CAF50" android:state_checked="true"/>
+
+    <!-- OFF (Light Gray) -->
+    <item android:color="#E0E0E0"/>
+</selector>
